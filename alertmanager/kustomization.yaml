@@ -9,7 +9,7 @@ commonLabels:
 
 resources:
 - alertmanager.yaml
-- ingress.yaml
+# - ingress.yaml
 - secret-config.yaml
 - service.yaml
 - service-monitor.yaml

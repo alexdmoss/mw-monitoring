@@ -24,6 +24,8 @@ When this is up and running, you should be able to `kubectl port-forward svc/ale
 
 ### Authentication
 
+> _Currently disabled it, as use the UI so rarely that port-forwarded is acceptable for me_
+
 Basic Auth has been replaced with Google's Identity Aware Proxy across my shared `Gateway`. If looking for that config, look at commits before October 2023.
 
 > Note: The advice to use `BackendConfig` is wrong - this is not GA yet, and we continue to use `GCPBackendPolicy` in the meantime
