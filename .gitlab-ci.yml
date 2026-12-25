@@ -27,7 +27,7 @@ variables:
   # renovate: datasource=github-releases depName=prometheus/node_exporter
   NODE_EXPORTER_VERSION: v1.13.1
   # renovate: datasource=docker depName=grafana/grafana
-  GRAFANA_VERSION: 13.4.0
+  GRAFANA_VERSION: 13.4.1
 
 .k8s:
   image: al3xos/ci-tools:latest
